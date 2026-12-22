@@ -84,7 +84,6 @@ This is a fork of [IDRIHOUSSAM777/TRANSIT_IT](https://github.com/IDRIHOUSSAM777/
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=abdou9amsos&show_icons=true&hide_border=true&bg_color=0f0a1f&title_color=a78bfa&icon_color=818cf8&text_color=e0e7ff" alt="GitHub statistics" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdou9amsos&layout=compact&hide_border=true&bg_color=0f0a1f&title_color=a78bfa&text_color=e0e7ff" alt="Top languages" height="165" />
 
 <img src="https://streak-stats.demolab.com?user=abdou9amsos&hide_border=true&background=0F0A1F&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C4B5FD&currStreakNum=E0E7FF&sideNums=E0E7FF&dates=818CF8" alt="Contribution streak" />
 
